@@ -1,0 +1,1 @@
+/usr/bin/g++ CMakeFiles/sfml_app.dir/main.cpp.o -o sfml_app  /home/tomasz/Documents/SFML-dynamic-static-runtime/bin/sfml-graphics-3.dll /home/tomasz/Documents/SFML-dynamic-static-runtime/bin/sfml-window-3.dll /home/tomasz/Documents/SFML-dynamic-static-runtime/bin/sfml-system-3.dll 

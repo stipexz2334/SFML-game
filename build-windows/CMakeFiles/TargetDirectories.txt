@@ -1,0 +1,3 @@
+/home/tomasz/Documents/M3J2/build-windows/CMakeFiles/sfml_app.dir
+/home/tomasz/Documents/M3J2/build-windows/CMakeFiles/edit_cache.dir
+/home/tomasz/Documents/M3J2/build-windows/CMakeFiles/rebuild_cache.dir
